@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Proto2Json", "Proto2Json\Proto2Json.csproj", "{934C2A8C-804D-493B-B34B-B337CDFD8725}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Proto2Json.Tests", "Proto2Json.Tests\Proto2Json.Tests.csproj", "{079DB49B-F67D-47E1-A0F5-7E4B15D231A8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{934C2A8C-804D-493B-B34B-B337CDFD8725}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{934C2A8C-804D-493B-B34B-B337CDFD8725}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{934C2A8C-804D-493B-B34B-B337CDFD8725}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{934C2A8C-804D-493B-B34B-B337CDFD8725}.Release|Any CPU.Build.0 = Release|Any CPU
+		{079DB49B-F67D-47E1-A0F5-7E4B15D231A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{079DB49B-F67D-47E1-A0F5-7E4B15D231A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{079DB49B-F67D-47E1-A0F5-7E4B15D231A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{079DB49B-F67D-47E1-A0F5-7E4B15D231A8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9AB818C0-4368-4548-A1C0-582B932196C2}
+	EndGlobalSection
+EndGlobal
