@@ -1,9 +1,6 @@
-﻿using System.Collections.Generic;
+﻿namespace Proto2Json.ProtoCompilation;
 
-namespace Proto2Json.ProtoCompilation
+internal interface IProtoToCSharpCompiler
 {
-    internal interface IProtoToCSharpCompiler
-    {
-        IDictionary<string, string> CompileToCSharp(IEnumerable<string> protofiles);
-    }
+    IEnumerable<string> CompileToCShap(IEnumerable<string> protofiles);
 }
