@@ -42,11 +42,27 @@ public interface IProto2Json
     /// <summary>
     /// 
     /// </summary>
+    /// <param name="messageName"></param>
+    /// <param name="protobufMessage"></param>
+    /// <returns></returns>
+    string GetJsonFromProtobufMessage(string messageName, byte[] protobufMessage, JsonFormatter.Settings? serializerSettings);
+
+    /// <summary>
+    /// 
+    /// </summary>
     /// <param name="assembly"></param>
     /// <param name="messageName"></param>
     /// <param name="jsonMessage"></param>
     /// <returns></returns>
     IMessage GetProtobufMessageFromJson(Proto2JsonAssembly assembly, string messageName, string jsonMessage);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="messageName"></param>
+    /// <param name="jsonMessage"></param>
+    /// <returns></returns>
+    IMessage GetProtobufMessageFromJson(string messageName, string jsonMessage);
 
     /// <summary>
     /// 
@@ -61,25 +77,9 @@ public interface IProto2Json
     /// 
     /// </summary>
     /// <param name="messageName"></param>
-    /// <param name="protobufMessage"></param>
-    /// <returns></returns>
-    string GetJsonFromProtobufMessage(string messageName, byte[] protobufMessage);
-
-    /// <summary>
-    /// 
-    /// </summary>
-    /// <param name="messageName"></param>
     /// <param name="jsonMessage"></param>
     /// <returns></returns>
-    IMessage GetProtobufMessageFromJson(string messageName, string jsonMessage);
-
-    /// <summary>
-    /// 
-    /// </summary>
-    /// <param name="messageName"></param>
-    /// <param name="jsonMessage"></param>
-    /// <returns></returns>
-    IMessage GetProtobufByteArrayFromJson(string messageName, string jsonMessage);
+    byte[] GetProtobufByteArrayFromJson(string messageName, string jsonMessage);
 
     /// <summary>
     /// 

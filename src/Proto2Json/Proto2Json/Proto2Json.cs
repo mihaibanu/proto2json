@@ -49,12 +49,12 @@ internal class Proto2Json : IProto2Json
         return _assemblyTypeCache.GetAssembly(messageName);
     }
 
-    public string GetJsonFromProtobufMessage(Proto2JsonAssembly assembly, string messageName, byte[] protobufMessage)
+    public string GetJsonFromProtobufMessage(Proto2JsonAssembly assembly, string messageName, byte[] protobufMessage, JsonFormatter.Settings? serializerSettings)
     {
         throw new NotImplementedException();
     }
 
-    public string GetJsonFromProtobufMessage(string messageName, byte[] protobufMessage)
+    public string GetJsonFromProtobufMessage(string messageName, byte[] protobufMessage, JsonFormatter.Settings? serializerSettings)
     {
         throw new NotImplementedException();
     }
@@ -64,7 +64,7 @@ internal class Proto2Json : IProto2Json
         throw new NotImplementedException();
     }
 
-    public IMessage GetProtobufByteArrayFromJson(string messageName, string jsonMessage)
+    public byte[] GetProtobufByteArrayFromJson(string messageName, string jsonMessage)
     {
         throw new NotImplementedException();
     }
